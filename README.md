@@ -12,6 +12,10 @@ Still on my way to find best area of work in IT.
 - **Machine learning:** CatBoost, Streamlit
 - **Tools:** Git, GitHub, CMake,Docker,Postman
 
+### [📚 BookBridge](https://github.com/Birzhik228/Final_IFP)
+A library lending and reservation application built with C#,
+.NET, Blazor, and SQLite. It supports borrowing requests, loans,
+notifications, and an automatic reservation queue.
 
 ### [Backrooms](https://github.com/Birzhik228/backrooms-cgf)
 A first-person horror exploration game built with C++ and OpenGL

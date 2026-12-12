@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**Birzhik228/Birzhik228** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at Astana IT University, based in
+Astana, Kazakhstan🙌
 
-Here are some ideas to get you started:
+Still on my way to find best area of work in IT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies I've worked with
+
+- **Languages:** C++, C#, Python, HTML, CSS, JavaScript
+- **Graphics:** OpenGL, GLSL
+- **Machine learning:** CatBoost, Streamlit
+- **Tools:** Git, GitHub, CMake,Docker,Postman
+
+
+### [Backrooms](https://github.com/Birzhik228/backrooms-cgf)
+A first-person horror exploration game built with C++ and OpenGL
+as a team project for Computer Graphics Fundamentals.

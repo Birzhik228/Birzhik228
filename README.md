@@ -26,7 +26,7 @@ A machine learning project that estimates apartment prices in Astana.
 It includes a Streamlit interface and a CatBoost prediction model.
 
 
-Some of my first projects created in 2021-2022
+Some of my first projects created in 2021-2022:
 
 ### [Trim Haven](https://github.com/Birzhik228/Trim-Haven)
 A web project built with HTML, CSS, and JavaScript.
